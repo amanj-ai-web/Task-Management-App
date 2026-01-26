@@ -78,7 +78,7 @@ const TaskItem = ({ task, onDelete, onToggle, onUpdate }) => {
               className="px-3 py-2 bg-teal-600 text-white rounded-lg hover:bg-teal-700 transition flex items-center justify-center"
               title="Edit"
             >
-              <FontAwesomeIcon icon={faEdit} className="text-sm sm:text-base" />
+              <FontAwesomeIcon icon={faEdit} className="text-sm sm:text-base"/>
             </button>
             <button
               onClick={() => onDelete(task.id)}

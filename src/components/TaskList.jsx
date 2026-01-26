@@ -1,4 +1,3 @@
-import PropTypes from 'prop-types';
 import TaskItem from './TaskItem';
 
 const TaskList = ({ tasks, onDeleteTask, onToggleTask, onUpdateTask }) => {
@@ -21,13 +20,6 @@ const TaskList = ({ tasks, onDeleteTask, onToggleTask, onUpdateTask }) => {
       )}
     </div>
   );
-};
-
-TaskList.propTypes = {
-  tasks: PropTypes.array.isRequired,
-  onDeleteTask: PropTypes.func.isRequired,
-  onToggleTask: PropTypes.func.isRequired,
-  onUpdateTask: PropTypes.func.isRequired,
 };
 
 export default TaskList;
